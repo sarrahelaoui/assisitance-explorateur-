@@ -7,63 +7,12 @@
 <meta name="theme-color" content="#8a3410">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>Namib Cockpit – Assistance explorateur</title>
-<style>
-:root{--bg:#f7ead3;--card:#fff8ec;--ink:#3b2314;--mut:#7a5b44;--ter:#c1440e;--och:#e3a857;--sun:#f2b441;--ok:#4f7a3a;--bd:#e6cfa8;--nav:#8a3410;--navink:#fff3de;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d130c;--card:#2a1b11;--ink:#f6e3c4;--mut:#c9a97f;--bd:#4a3220;--nav:#5c2108;--ok:#8fc06a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1d130c;--card:#2a1b11;--ink:#f6e3c4;--mut:#c9a97f;--bd:#4a3220;--nav:#5c2108;--ok:#8fc06a;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,"Segoe UI",Roboto,sans-serif}
-nav{position:sticky;top:0;z-index:5;background:var(--nav);color:var(--navink);display:flex;align-items:center;gap:14px;padding:10px 18px;flex-wrap:wrap}
-nav b{font-size:1.15rem;letter-spacing:.5px}
-nav a{color:var(--navink);text-decoration:none;opacity:.9;padding:4px 8px;border-radius:6px}
-nav a:hover{background:rgba(255,255,255,.15)}
-.sp{flex:1}
-.pill{font-size:.8rem;padding:3px 10px;border-radius:99px;background:var(--ok);color:#fff}
-.pill.off{background:#444}
-.btn{border:0;border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer;background:var(--och);color:#3b2314;font-size:.95rem}
-.btn.sos{background:#d8260f;color:#fff}
-.hero{background:linear-gradient(135deg,#c1440e,#e3a857 60%,#f6d38a);color:#fff;padding:26px 18px}
-.hero h1{margin:0 0 4px;font-size:1.6rem;text-shadow:0 1px 3px rgba(0,0,0,.3)}
-.hero p{margin:0;max-width:760px}
-.wrap{display:grid;grid-template-columns:1fr 360px;gap:16px;padding:16px 18px;max-width:1280px;margin:auto}
-@media(max-width:900px){.wrap{grid-template-columns:1fr}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px}
-.card h3{margin:0 0 6px;font-size:.8rem;text-transform:uppercase;letter-spacing:.6px;color:var(--mut)}
-.big{font-size:1.9rem;font-weight:800}
-.sec{margin-top:16px}
-.sec>h2{margin:0 0 8px;font-size:1.15rem;color:var(--ter)}
-.risk{height:12px;border-radius:99px;background:linear-gradient(90deg,#6fa14b,#f2b441,#d8260f);position:relative;margin-top:8px}
-.risk i{position:absolute;top:-4px;width:6px;height:20px;background:var(--ink);border-radius:3px;transition:left .5s}
-ul{list-style:none;margin:0;padding:0}
-li.al{padding:8px 10px;border-left:5px solid var(--och);background:var(--bg);border-radius:6px;margin-bottom:6px;font-size:.92rem}
-li.al.hi{border-color:#d8260f}
-label.ck{display:flex;gap:10px;align-items:center;padding:8px 4px;border-bottom:1px dashed var(--bd);cursor:pointer}
-input[type=checkbox]{width:20px;height:20px;accent-color:var(--ter)}
-.bar{height:10px;background:var(--bd);border-radius:99px;overflow:hidden;margin:6px 0}
-.bar i{display:block;height:100%;background:var(--ter);width:0;transition:width .4s}
-aside{display:flex;flex-direction:column;gap:14px;position:sticky;top:64px;align-self:start;max-height:calc(100vh - 80px)}
-@media(max-width:900px){aside{position:static;max-height:none}}
-.callbox{background:linear-gradient(160deg,#d8260f,#8a1a08);color:#fff;border-radius:14px;padding:14px;text-align:center}
-.callbox .btn{width:100%;font-size:1.05rem;padding:14px;background:#fff;color:#b01e0a}
-.callbox p{margin:8px 0 0;font-size:.85rem}
-.chat{display:flex;flex-direction:column;min-height:0;flex:1}
-.msgs{overflow-y:auto;height:300px;display:flex;flex-direction:column;gap:8px;padding:4px}
-.m{padding:8px 12px;border-radius:12px;max-width:90%;font-size:.92rem;white-space:pre-line}
-.m.u{align-self:flex-end;background:var(--ter);color:#fff}
-.m.b{align-self:flex-start;background:var(--bg);border:1px solid var(--bd)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.chips button{border:1px solid var(--ter);background:transparent;color:var(--ter);border-radius:99px;padding:4px 10px;cursor:pointer;font-size:.8rem}
-.in{display:flex;gap:6px}
-.in input{flex:1;padding:9px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);font-size:1rem}
-footer{background:var(--nav);color:var(--navink);padding:18px;margin-top:24px;text-align:center;font-size:.85rem}
-footer a{color:var(--och)}
+<link rel="stylesheet" href="style.css">
 </style>
 </head>
 <body>
 <nav>
-  <b>🏜️ NAMIB COCKPIT</b>
+  <b>assitance Explorateur</b>
   <a href="#dash">Dashboard</a><a href="#check">Check-list</a><a href="#alertes">Alertes</a><a href="#copilot">Copilote</a>
   <span class="sp"></span>
   <span id="net" class="pill">En ligne</span>
